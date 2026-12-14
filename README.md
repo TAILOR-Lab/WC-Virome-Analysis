@@ -1,5 +1,5 @@
-World Cup Virome Analyis
-=====================
+World Cup Virome Analysis
+=========================
 
 This repository contains the code, data, and analysis pipelines for:
 
@@ -24,6 +24,7 @@ WC-WW-Analysis/
 │   └── Fig_02/                    # Figure 2: composition across summers, viral signal, rare taxa
 ├── results/human_filter/          # Curated species calls (the one input that cannot be regenerated)
 ├── List-of-Cities-Played.xlsx     # Tournament schedule used for the Figure 1D timeline
+└── data/                          # Input tables (not included; available upon request)
 ```
 
 **1. Data Preparation**
@@ -33,7 +34,7 @@ WC-WW-Analysis/
 Builds the three versions of the table every figure reads in.
 
 - `filter_human_viruses.py`: filters at the species level in three steps. (1) Candidate list: a species with a human host in Virus-Host DB, unless ICTV lists only non-vertebrate hosts, or whose name contains a human cue and no animal term. (2) Manual curation of each candidate into `Human-infecting` and `Human-pathogen` (documented to cause human disease, from literature review). (3) Keep every row of the retained species.
-- `results/human_filter/human_filter_species_manual_check_FINAL.tsv`: the manual calls. See `results/human_filter/README.md` for details, limits and reproduction steps.
+- `results/human_filter/human_filter_species_manual_check.tsv`: the manual calls for each of the 283 candidate species (`species`, `Human-pathogen`, `Human-infecting`, `kept_by_step`). `kept_by_step` records how a species entered the candidate list: `1 Virus-Host DB human` or `3 name cue` (step 2, the ICTV veto, only removes species). This file is the one input that cannot be regenerated.
 
 Datasets produced:
 
@@ -96,7 +97,7 @@ python Fig_02_D.py
 Dependencies (Project-Wide)
 ---------------------------
 - Python 3.13
-- pandas, numpy, scipy, scikit-learn, scikit-bio, statsmodels, matplotlib, seaborn, openpyxl
+- pandas, numpy, scipy, scikit-learn, scikit-bio, statsmodels, matplotlib, openpyxl
 - Geospatial: geopandas (Figure 1B)
 - R: metacoder, ggplot2, scales (Figure 1C)
 
