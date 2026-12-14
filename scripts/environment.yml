@@ -1,0 +1,22 @@
+# Python environment for the manuscript figures.
+# Versions match the environment the manuscript results were created with.
+#
+#   conda env create -f scripts/environment.yml && conda activate WC-WW
+#
+# R (Figure 1C only) is not managed here. Install R >= 4.5 and then:
+#   Rscript -e 'install.packages(c("metacoder", "ggplot2", "scales"))'
+# (verified with R 4.5.1, metacoder 0.3.9, ggplot2 4.0.3, scales 1.4.0)
+name: WC-WW
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pandas=3.0.3
+  - numpy=2.5.0
+  - scipy=1.18.0
+  - scikit-learn=1.9.0     # MDS (Fig 2 A)
+  - scikit-bio=0.7.3       # PERMANOVA / PERMDISP (Fig 2 A, B)
+  - statsmodels=0.14.6     # multiple-testing correction
+  - matplotlib=3.11.0
+  - geopandas=1.1.4        # Texas map (Fig 1 B)
+  - openpyxl=3.1.5         # reading .xlsx inputs

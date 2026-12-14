@@ -1,0 +1,284 @@
+species	Human-pathogen	Human-infecting	kept_by_step
+Alphacoronavirus amsterdamense	TRUE	TRUE	1 Virus-Host DB human
+Alphacoronavirus chicagoense	TRUE	TRUE	1 Virus-Host DB human
+Alphainfluenzavirus influenzae	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 1	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 10	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 11	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 13	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 14	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 2	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 3	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 4	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 5	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 6	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 7	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 8	TRUE	TRUE	1 Virus-Host DB human
+Alphapapillomavirus 9	TRUE	TRUE	1 Virus-Host DB human
+Alphapolyomavirus nonihominis	FALSE	TRUE	1 Virus-Host DB human
+Alphapolyomavirus octihominis	TRUE	TRUE	1 Virus-Host DB human
+Alphapolyomavirus quardecihominis	FALSE	TRUE	1 Virus-Host DB human
+Alphapolyomavirus quintihominis	TRUE	TRUE	1 Virus-Host DB human
+Alphapolyomavirus terdecihominis	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus cerco7	FALSE	FALSE	1 Virus-Host DB human
+Alphatorquevirus homin1	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin10	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin13	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin15	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin19	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin20	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin21	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin24	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin29	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin3	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin5	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin6	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin7	FALSE	TRUE	1 Virus-Host DB human
+Alphatorquevirus homin9	FALSE	TRUE	1 Virus-Host DB human
+Alphavirus chikungunya	TRUE	TRUE	1 Virus-Host DB human
+Amaruvirus aka	FALSE	FALSE	1 Virus-Host DB human
+Astrovirus MLB2	TRUE	TRUE	1 Virus-Host DB human
+Astrovirus MLB3	FALSE	TRUE	1 Virus-Host DB human
+Astrovirus VA3	FALSE	TRUE	1 Virus-Host DB human
+Astrovirus VA4	FALSE	TRUE	1 Virus-Host DB human
+Avian orthoreovirus	FALSE	FALSE	1 Virus-Host DB human
+Betacoronavirus 1	TRUE	TRUE	1 Virus-Host DB human
+Betacoronavirus hongkongense	TRUE	TRUE	1 Virus-Host DB human
+Betacoronavirus pandemicum	TRUE	TRUE	1 Virus-Host DB human
+Betainfluenzavirus influenzae	TRUE	TRUE	1 Virus-Host DB human
+Betapapillomavirus 1	TRUE	TRUE	1 Virus-Host DB human
+Betapapillomavirus 2	FALSE	TRUE	1 Virus-Host DB human
+Betapapillomavirus 3	FALSE	TRUE	1 Virus-Host DB human
+Betapapillomavirus 4	FALSE	TRUE	1 Virus-Host DB human
+Betapapillomavirus 5	FALSE	TRUE	1 Virus-Host DB human
+Betapolyomavirus hominis	TRUE	TRUE	1 Virus-Host DB human
+Betapolyomavirus quartihominis	FALSE	TRUE	1 Virus-Host DB human
+Betapolyomavirus secuhominis	TRUE	TRUE	1 Virus-Host DB human
+Betapolyomavirus tertihominis	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini10	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini12	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini16	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini18	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini26	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini27	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini5	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini7	FALSE	TRUE	1 Virus-Host DB human
+Betatorquevirus homini8	FALSE	TRUE	1 Virus-Host DB human
+Bocaparvovirus primate1	TRUE	TRUE	1 Virus-Host DB human
+Bocaparvovirus primate2	FALSE	TRUE	1 Virus-Host DB human
+Bufavirus-3	FALSE	TRUE	1 Virus-Host DB human
+Burkina Faso astrovirus	FALSE	TRUE	1 Virus-Host DB human
+Cardiovirus A	FALSE	FALSE	1 Virus-Host DB human
+Cardiovirus B	FALSE	FALSE	1 Virus-Host DB human
+Cardiovirus D	FALSE	TRUE	1 Virus-Host DB human
+Cosavirus A	FALSE	TRUE	1 Virus-Host DB human
+Cosavirus B	FALSE	TRUE	1 Virus-Host DB human
+Cosavirus D	FALSE	TRUE	1 Virus-Host DB human
+Cosavirus E	FALSE	TRUE	1 Virus-Host DB human
+Cosavirus JMY-2014	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus bashri	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus humana	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus insaan	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus maanav	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus manitan	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus manukha	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus mmadu	FALSE	TRUE	1 Virus-Host DB human
+Cyclovirus nhanloai	FALSE	TRUE	1 Virus-Host DB human
+Cytomegalovirus cercopithecinebeta5	FALSE	FALSE	1 Virus-Host DB human
+Cytomegalovirus humanbeta5	TRUE	TRUE	1 Virus-Host DB human
+Deltapolyomavirus decihominis	FALSE	TRUE	1 Virus-Host DB human
+Deltapolyomavirus septihominis	TRUE	TRUE	1 Virus-Host DB human
+Deltapolyomavirus sextihominis	FALSE	TRUE	1 Virus-Host DB human
+Deltapolyomavirus undecihominis	FALSE	TRUE	1 Virus-Host DB human
+Deltaretrovirus priTlym1	TRUE	TRUE	1 Virus-Host DB human
+Dependoparvovirus mammalian1	FALSE	TRUE	1 Virus-Host DB human
+Dependoparvovirus primate1	FALSE	TRUE	1 Virus-Host DB human
+Enterovirus A	TRUE	TRUE	1 Virus-Host DB human
+Enterovirus B	TRUE	TRUE	1 Virus-Host DB human
+Enterovirus C	TRUE	TRUE	1 Virus-Host DB human
+Enterovirus D	TRUE	TRUE	1 Virus-Host DB human
+Erythroparvovirus primate1	TRUE	TRUE	1 Virus-Host DB human
+Gammainfluenzavirus influenzae	TRUE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 1	TRUE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 10	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 11	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 12	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 13	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 14	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 15	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 16	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 17	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 18	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 19	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 2	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 20	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 21	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 22	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 23	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 24	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 25	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 26	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 27	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 3	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 4	TRUE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 5	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 6	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 7	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 8	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus 9	FALSE	TRUE	1 Virus-Host DB human
+Gammapapillomavirus sp.	FALSE	TRUE	1 Virus-Host DB human
+Gammaretrovirus porConc	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi10	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi11	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi12	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi13	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi14	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi2	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi3	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi4	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi5	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi6	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi7	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi8	FALSE	TRUE	1 Virus-Host DB human
+Gammatorquevirus homidi9	FALSE	TRUE	1 Virus-Host DB human
+Gemycircularvirus HV-GcV1	FALSE	TRUE	1 Virus-Host DB human
+Gemykibivirus humas1	FALSE	TRUE	1 Virus-Host DB human
+Gemykibivirus humas2	FALSE	TRUE	3 name cue
+Gemykibivirus humas4	FALSE	TRUE	1 Virus-Host DB human
+Gyrovirus galga1	FALSE	FALSE	1 Virus-Host DB human
+Gyrovirus homsa1	FALSE	TRUE	1 Virus-Host DB human
+Gyrovirus homsa2	FALSE	TRUE	1 Virus-Host DB human
+Gyrovirus homsa3	FALSE	TRUE	1 Virus-Host DB human
+Gyrovirus homsa4	FALSE	TRUE	3 name cue
+Hepacivirus hominis	TRUE	TRUE	3 name cue
+Hepatitis B virus	TRUE	TRUE	1 Virus-Host DB human
+Hepatitis delta virus	TRUE	TRUE	1 Virus-Host DB human
+Hepatitis E virus	TRUE	TRUE	1 Virus-Host DB human
+Hepatovirus ahepa	TRUE	TRUE	1 Virus-Host DB human
+Hetorquevirus hominid2	FALSE	TRUE	3 name cue
+HMO Astrovirus A	FALSE	TRUE	1 Virus-Host DB human
+Human astrovirus	TRUE	TRUE	1 Virus-Host DB human
+Human cosavirus	FALSE	TRUE	1 Virus-Host DB human
+Human echovirus AMS721	TRUE	TRUE	3 name cue
+Human erythrovirus V9	TRUE	TRUE	1 Virus-Host DB human
+Human fecal virus Jorvi2	FALSE	TRUE	1 Virus-Host DB human
+Human fecal virus Jorvi4	FALSE	TRUE	1 Virus-Host DB human
+Human fecal virus Tarto	FALSE	TRUE	3 name cue
+Human mastadenovirus A	TRUE	TRUE	1 Virus-Host DB human
+Human mastadenovirus B	TRUE	TRUE	1 Virus-Host DB human
+Human mastadenovirus C	TRUE	TRUE	1 Virus-Host DB human
+Human mastadenovirus D	TRUE	TRUE	1 Virus-Host DB human
+Human mastadenovirus E	TRUE	TRUE	1 Virus-Host DB human
+Human mastadenovirus F	TRUE	TRUE	1 Virus-Host DB human
+Human mastadenovirus G	TRUE	TRUE	1 Virus-Host DB human
+Human papillomavirus	TRUE	TRUE	1 Virus-Host DB human
+human papillomavirus 214	FALSE	TRUE	3 name cue
+human papillomavirus 215	FALSE	TRUE	3 name cue
+human papillomavirus 226	FALSE	TRUE	3 name cue
+Human papillomavirus 228	FALSE	TRUE	3 name cue
+Human papillomavirus KC5	FALSE	TRUE	1 Virus-Host DB human
+Human papillomavirus sp.	FALSE	TRUE	3 name cue
+Human papillomavirus type 190	FALSE	TRUE	3 name cue
+Human papillomavirus type 194	FALSE	TRUE	3 name cue
+Human papillomavirus type 203	FALSE	TRUE	1 Virus-Host DB human
+Human papillomavirus type 211	FALSE	TRUE	3 name cue
+Human papillomavirus type 212	FALSE	TRUE	3 name cue
+Human papillomavirus type 213	FALSE	TRUE	3 name cue
+Human papillomavirus type 221	FALSE	TRUE	3 name cue
+Human papillomavirus type 222	FALSE	TRUE	3 name cue
+Human papillomavirus type 229	FALSE	TRUE	3 name cue
+Human papillomavirus type 85	FALSE	TRUE	1 Virus-Host DB human
+Human parechovirus 1B	TRUE	TRUE	3 name cue
+Human polyomavirus 16	FALSE	TRUE	3 name cue
+Human PoSCV5-like circular virus	FALSE	TRUE	1 Virus-Host DB human
+Human respiratory circovirus-like 1	FALSE	TRUE	3 name cue
+Human respiratory circular DNA virus	FALSE	TRUE	3 name cue
+Human rotavirus B219	TRUE	TRUE	3 name cue
+Kobuvirus aichi	TRUE	TRUE	1 Virus-Host DB human
+Kobuvirus bejaponia	FALSE	FALSE	1 Virus-Host DB human
+Lentivirus humimdef1	TRUE	TRUE	1 Virus-Host DB human
+Lymphocryptovirus humangamma4	TRUE	TRUE	1 Virus-Host DB human
+Lyssavirus rabies	TRUE	TRUE	1 Virus-Host DB human
+Mamastrovirus hominis	TRUE	TRUE	1 Virus-Host DB human
+Mamastrovirus melbournense	FALSE	TRUE	1 Virus-Host DB human
+Mamastrovirus virginiaense	TRUE	TRUE	1 Virus-Host DB human
+Mammalian orthoreovirus	FALSE	TRUE	1 Virus-Host DB human
+Memtorquevirus hominid14	FALSE	TRUE	3 name cue
+Metapneumovirus hominis	TRUE	TRUE	1 Virus-Host DB human
+Molluscipoxvirus molluscum	TRUE	TRUE	1 Virus-Host DB human
+Morbillivirus hominis	TRUE	TRUE	1 Virus-Host DB human
+Mupapillomavirus 1	TRUE	TRUE	1 Virus-Host DB human
+Mupapillomavirus 2	TRUE	TRUE	1 Virus-Host DB human
+Mupapillomavirus 3	FALSE	TRUE	1 Virus-Host DB human
+Murine leukemia virus	FALSE	FALSE	1 Virus-Host DB human
+Nicoomyvirus moldensis	FALSE	FALSE	1 Virus-Host DB human
+Norovirus norwalkense	TRUE	TRUE	1 Virus-Host DB human
+Nupapillomavirus 1	TRUE	TRUE	1 Virus-Host DB human
+Orthobunyavirus keystoneense	FALSE	TRUE	1 Virus-Host DB human
+Orthobunyavirus oropoucheense	TRUE	TRUE	1 Virus-Host DB human
+Orthoflavivirus denguei	TRUE	TRUE	1 Virus-Host DB human
+Orthoflavivirus nilense	TRUE	TRUE	1 Virus-Host DB human
+Orthohantavirus hantanense	TRUE	TRUE	1 Virus-Host DB human
+Orthopicobirnavirus hominis	FALSE	TRUE	1 Virus-Host DB human
+Orthopneumovirus hominis	TRUE	TRUE	1 Virus-Host DB human
+Orthopoxvirus cowpox	FALSE	FALSE	1 Virus-Host DB human
+Orthopoxvirus ectromelia	FALSE	TRUE	1 Virus-Host DB human
+Orthopoxvirus monkeypox	TRUE	TRUE	1 Virus-Host DB human
+Orthopoxvirus vaccinia	FALSE	TRUE	1 Virus-Host DB human
+Orthopoxvirus variola	TRUE	TRUE	1 Virus-Host DB human
+Orthorubulavirus hominis	TRUE	TRUE	1 Virus-Host DB human
+Orthorubulavirus laryngotracheitidis	TRUE	TRUE	1 Virus-Host DB human
+Orthorubulavirus mammalis	FALSE	TRUE	1 Virus-Host DB human
+Orthorubulavirus parotitidis	TRUE	TRUE	1 Virus-Host DB human
+Papillomavirus homo7221	FALSE	TRUE	3 name cue
+Papillomavirus homo7269	FALSE	TRUE	3 name cue
+Papillomavirus homo7299	FALSE	TRUE	3 name cue
+Papillomavirus homo7334	FALSE	TRUE	3 name cue
+Papillomavirus homo7350	FALSE	TRUE	3 name cue
+Papillomavirus homo7424	FALSE	TRUE	3 name cue
+Papillomavirus homo7570	FALSE	TRUE	3 name cue
+Papillomavirus homo8923	FALSE	TRUE	3 name cue
+Parapoxvirus orf	FALSE	FALSE	1 Virus-Host DB human
+Parechovirus A	TRUE	TRUE	1 Virus-Host DB human
+Paslahepevirus balayani	TRUE	TRUE	1 Virus-Host DB human
+Pegivirus columbiaense	FALSE	TRUE	1 Virus-Host DB human
+Pegivirus hominis	FALSE	TRUE	1 Virus-Host DB human
+Protoparvovirus primate1	FALSE	TRUE	1 Virus-Host DB human
+Protoparvovirus primate3	FALSE	TRUE	1 Virus-Host DB human
+Protoparvovirus rodent1	FALSE	FALSE	1 Virus-Host DB human
+Pteropine orthoreovirus	FALSE	FALSE	1 Virus-Host DB human
+Respirovirus laryngotracheitidis	TRUE	TRUE	1 Virus-Host DB human
+Respirovirus pneumoniae	TRUE	TRUE	1 Virus-Host DB human
+Rhadinovirus humangamma8	TRUE	TRUE	1 Virus-Host DB human
+Rhinovirus A	TRUE	TRUE	1 Virus-Host DB human
+Rhinovirus B	TRUE	TRUE	1 Virus-Host DB human
+Rhinovirus C	TRUE	TRUE	1 Virus-Host DB human
+Roseolovirus humanbeta6a	TRUE	TRUE	1 Virus-Host DB human
+Roseolovirus humanbeta6b	TRUE	TRUE	1 Virus-Host DB human
+Roseolovirus humanbeta7	TRUE	TRUE	1 Virus-Host DB human
+Rotavirus alphagastroenteritidis	TRUE	TRUE	1 Virus-Host DB human
+Rotavirus aspergastroenteritidis	TRUE	TRUE	1 Virus-Host DB human
+Rotavirus betagastroenteritidis	TRUE	TRUE	1 Virus-Host DB human
+Rotavirus tritogastroenteritidis	TRUE	TRUE	1 Virus-Host DB human
+Rubivirus rubellae	TRUE	TRUE	1 Virus-Host DB human
+Salivirus A	FALSE	TRUE	1 Virus-Host DB human
+Salivirus FHB	FALSE	TRUE	1 Virus-Host DB human
+Samektorquevirus hominid16	FALSE	TRUE	3 name cue
+Sapovirus sapporoense	TRUE	TRUE	1 Virus-Host DB human
+Seadornavirus bannaense	TRUE	TRUE	1 Virus-Host DB human
+Simian mastadenovirus C	FALSE	FALSE	1 Virus-Host DB human
+Simplexvirus humanalpha1	TRUE	TRUE	1 Virus-Host DB human
+Simplexvirus humanalpha2	TRUE	TRUE	1 Virus-Host DB human
+Small anellovirus	FALSE	TRUE	1 Virus-Host DB human
+Tetraparvovirus primate1	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus 11	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus 12	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus 16	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus 27	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus 28	FALSE	TRUE	1 Virus-Host DB human
+Torque teno virus 8	FALSE	TRUE	1 Virus-Host DB human
+TTV-like mini virus	FALSE	TRUE	1 Virus-Host DB human
+Varicellovirus humanalpha3	TRUE	TRUE	1 Virus-Host DB human
+Venezuelan equine encephalitis virus	TRUE	TRUE	1 Virus-Host DB human
+Vesiculovirus indiana	FALSE	FALSE	1 Virus-Host DB human
